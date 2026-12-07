@@ -4,7 +4,7 @@ Self-hosted RADIUS and billing for MikroTik ISPs. This repository holds the rele
 
 ## Install
 
-On a fresh Ubuntu 22.04, 24.04 or 26.04 LTS, or Debian 12 server:
+On a fresh Ubuntu 22.04, 24.04 or 26.04 LTS, or Debian 12 or 13 server:
 
 ```bash
 sudo bash -c "$(wget -qO- https://github.com/stefanmk87/radiusflow/releases/latest/download/get.sh)"
